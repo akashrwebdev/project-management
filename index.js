@@ -1,1 +1,12 @@
-console.log("hello boss welcome back");
+import dotenv from "dotenv";
+
+dotenv.config({
+  path: "./.env",
+});
+
+let myusername = process.env.username;
+
+
+console.log("value:", myusername);
+
+console.log("hello boss welcome back ");
