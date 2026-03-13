@@ -1,0 +1,19 @@
+{
+  "name": "projectmanagment",
+  "version": "1.0.0",
+  "description": "a project managment application for bigginers",
+  "keywords": [
+    "backend",
+    "api"
+  ],
+  "license": "ISC",
+  "author": "Akash",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
