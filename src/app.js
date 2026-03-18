@@ -1,5 +1,6 @@
 import express, { urlencoded } from "express";
 import cors from "cors";
+import { healthCheck } from "./controllers/healthcheck.controller.js";
 
 const app = express();
 
@@ -17,6 +18,10 @@ app.use(
     allowedHeaders: ["Content-Type", "Authorization"],
   }),
 );
+
+import healthCheckRouter from "./routes/healthcheck.routes.js"
+
+app.use("/api/v1/healthcheck", healthCheckRouter)
 
 app.get("/", (req, res) => {
   res.send("Good afternoon sir");
